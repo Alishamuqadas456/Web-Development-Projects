@@ -1,0 +1,29 @@
+<section class="page" id="page-product-details">
+    <div class="container">
+        <div class="details-box">
+            <div class="details-image">
+                <img id="detail-image" class="product-img" src="images/headphones.jpg" alt="Product image">
+            </div>
+            <div class="details-info">
+                <h1 id="detail-name">Wireless Headphones</h1>
+                <p><strong>Category:</strong> <span id="detail-category"></span></p>
+                <p><strong>Brand:</strong> <span id="detail-brand"></span></p>
+                <p><strong>Rating:</strong> <span id="detail-rating"></span></p>
+                <h2 id="detail-price"></h2>
+                <p id="detail-description"></p>
+
+                <div class="quantity-section">
+                    <strong>Quantity:</strong>
+                    <button type="button" onclick="changeQuantity(-1)">-</button>
+                    <input type="number" id="product-quantity" value="1" min="1" max="10" readonly>
+                    <button type="button" onclick="changeQuantity(1)">+</button>
+                </div>
+
+                <button class="btn" onclick="addSelectedProductToCart()">Add to Cart</button>
+                <button class="btn btn-light" id="wishlist-btn" onclick="addCurrentProductToWishlist()">♡ Add to Wishlist</button>
+                <br>
+                <a href="#products" class="btn btn-light">← Back to Products</a>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,18 @@
+<section class="page" id="page-settings">
+    <div>
+        <div class="form-card">
+            <h2>Settings</h2>
+            <p class="sub">Manage your account and appearance.</p>
+            <div class="switch-row">
+                <strong>Dark Mode</strong>
+                <input type="checkbox" id="dark-toggle" onchange="toggleDark()">
+            </div>
+            <div class="form-group">
+                <label for="settings-name">Change Display Name (login required)</label>
+                <input type="text" id="settings-name" placeholder="Your full name">
+            </div>
+            <button class="btn" onclick="saveSettings()">Save Settings</button>
+            <p id="settings-message" class="form-message"></p>
+        </div>
+    </div>
+</section>

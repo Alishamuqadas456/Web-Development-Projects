@@ -1,0 +1,25 @@
+<section class="page" id="page-login">
+    <div>
+        <div class="form-card">
+            <h2>Welcome Back!</h2>
+            <p class="sub">Login to continue shopping with ShopEase.</p>
+            <form id="login-form" novalidate>
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="login-password" placeholder="Enter your password">
+                        <button type="button" class="toggle-password" onclick="togglePassword('login-password', this)">Show</button>
+                    </div>
+                </div>
+                <a href="#" class="forgot" onclick="forgotPassword(); return false;">Forgot Password?</a>
+                <button type="submit" class="btn">Login</button>
+                <p id="login-message" class="form-message"></p>
+            </form>
+            <p class="form-switch">Don't have an account? <a href="#signup">Sign Up</a></p>
+        </div>
+    </div>
+</section>

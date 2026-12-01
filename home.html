@@ -1,0 +1,55 @@
+<section class="page" id="page-home">
+    <section class="welcome-banner">
+        <h1>Welcome to ShopEase!</h1>
+        <p>Discover quality products at affordable prices, from the comfort of your home.</p>
+        <a href="#products" class="btn btn-white">Start Shopping</a>
+    </section>
+
+    <section class="slideshow">
+        <div class="slide active" style="background-image: url('images/electronics.jpg')">
+            <h2>Big Summer Sale!</h2>
+            <p>Enjoy amazing discounts on your favourite electronics.</p>
+            <a href="#products" class="btn btn-white">Shop Now</a>
+        </div>
+        <div class="slide" style="background-image: url('images/clothing.jpg')">
+            <h2>New Arrivals Are Here!</h2>
+            <p>Explore our latest collection of trending products.</p>
+            <a href="#products" class="btn btn-white">Explore Now</a>
+        </div>
+        <div class="slide" style="background-image: url('images/beauty.jpg')">
+            <h2>Free Delivery Over Rs. 5,000!</h2>
+            <p>Shop more and save more with ShopEase.</p>
+            <a href="#products" class="btn btn-white">Shop Now</a>
+        </div>
+        <div class="slide" style="background-image: url('images/category-shoes.jpg')">
+            <h2>Special Offers Just For You!</h2>
+            <p>Find amazing deals across all categories.</p>
+            <a href="#products" class="btn btn-white">View Offers</a>
+        </div>
+        <button class="prev" onclick="changeSlide(-1)" aria-label="Previous slide">&#10094;</button>
+        <button class="next" onclick="changeSlide(1)" aria-label="Next slide">&#10095;</button>
+        <div class="dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-grid"></div>
+
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-grid" data-tag="featured"></div>
+
+        <h2 class="section-title">New Arrivals</h2>
+        <div class="product-grid" data-tag="new"></div>
+
+        <h2 class="section-title">Best Sellers</h2>
+        <div class="product-grid" data-tag="bestseller"></div>
+
+        <h2 class="section-title">Special Offers</h2>
+        <div class="product-grid" data-tag="offer"></div>
+    </div>
+</section>
