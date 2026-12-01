@@ -1,8 +1,12 @@
 # Web-Development-Projects
  Project Name: ShopEase
+ 
 Project Type: E-commerce / Online Shopping Website
+
 Technologies: HTML, CSS, JavaScript
+
 Design Theme: Orange
+
 Main Features:
 - Homepage with product listings
 - Product details
